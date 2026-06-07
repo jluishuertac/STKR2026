@@ -1,0 +1,15 @@
+# Cloudflare Pages — SPA Redirects
+
+# Stripe payment result redirects
+/payment-success  /?payment=success  200
+/payment-failure  /?payment=failure  200
+/payment-cancel   /?payment=cancel   200
+/payment-pending  /?payment=pending  200
+
+# MP payment result (Mercado Pago)
+/mp-success  /?status=approved     200
+/mp-failure  /?status=rejected     200
+/mp-pending  /?status=pending      200
+
+# SPA fallback — todas las rutas a index.html
+/*  /index.html  200

@@ -1,0 +1,15 @@
+{
+  "name": "stkr26",
+  "version": "2.0.0",
+  "description": "STKR26 — Álbum Mundial 2026 SaaS PWA",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "deploy:functions": "supabase functions deploy create-mp-payment && supabase functions deploy stripe-webhook && supabase functions deploy mp-webhook && supabase functions deploy verify-payment && supabase functions deploy admin-action",
+    "deploy:sql": "echo 'Ejecutar SQL manualmente en Supabase Dashboard en orden: 01, 02, 03'",
+    "lint": "echo 'No bundler configurado — SPA vanilla'"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
